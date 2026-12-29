@@ -3,17 +3,15 @@ This project is a fully functional Fitness Tracker App built using Flutter for t
 
 Project Structure & Architecture
 fitness_tracker_app/
-│
-├── lib/
-│   ├── models/
-│   │   └── activity.dart       # Data model for fitness activities (type, duration, calories, date)
-│   ├── screens/
-│   │   ├── dashboard.dart      # Main dashboard with summary cards and weekly progress chart
-│   │   └── add_activity.dart   # Form screen to log new fitness workouts
-│   └── main.dart               # App entry point, Provider state management, and theme configuration
-│
-├── pubspec.yaml                # Project dependencies (provider, fl_chart, intl)
-└── README.md                   # Project documentation
+── lib/
+   ├── models/
+   │   └── activity.dart       # Data model for fitness activities (type, duration, calories, date)
+   ├── screens/
+   │   ├── dashboard.dart      # Main dashboard with summary cards and weekly progress chart
+   │   └── add_activity.dart   # Form screen to log new fitness workouts
+        main.dart               # App entry point, Provider state management, and theme configuration
+       pubspec.yaml                # Project dependencies (provider, fl_chart, intl)
+       README.md                   # Project documentation
 
 Key Features & Requirements Met
     1. Daily Fitness Tracking: Track steps, workouts, and calories burned with a clear, engaging dashboard.
@@ -32,7 +30,5 @@ How to Run Locally
        flutter pub get
     3. Run the App:
        flutter run
-
-CodeAlpha Internship Submission
     • Repository Name: CodeAlpha_FitnessTracker
     • Instructions: Upload this folder to GitHub, record a video explanation, post on LinkedIn tagging @CodeAlpha, and submit via the official form.
